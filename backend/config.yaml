@@ -1,0 +1,9 @@
+video_source: 0  # Use 0 for local webcam, or provide an RTSP/HTTP URL
+hazard_classes:
+  - chair
+  - person
+  - tv
+  - dining table
+confidence_threshold: 0.5
+inference_throttle_n: 3 # Run inference every Nth frame
+gemini_api_key: "AQ.Ab8RN6ImUogpMNkOkf93RfQbUvCZIR2fxkUDvE41DBaw3ZupAg"
